@@ -23,3 +23,12 @@ Aplicația va fi disponibilă implicit pe http://localhost:3000.
 
 4.Conectarea la backend:
 Asigură-te că backend-ul rulează pe http://localhost:8080.
+
+
+!!!!
+
+NOTA: Daca aplicatia se va deschide direct in pagina dashboard, nu va avea date.
+Trebuie facut Logout + Login cu credentialele de admin :
+user: admin, parola: admin123
+
+!!!!!
